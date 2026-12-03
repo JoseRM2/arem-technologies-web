@@ -35,6 +35,18 @@ export function Footer() {
               >
                 AREM PDF Studio
               </Link>
+              <Link
+                href="/productos/manejo-de-personal"
+                className="hover:text-[#5bb0ff] text-slate-300 transition-colors"
+              >
+                Manejo de Personal
+              </Link>
+              <Link
+                href="/productos/encuestas-a-medida"
+                className="hover:text-[#5bb0ff] text-slate-300 transition-colors"
+              >
+                Encuestas a Medida
+              </Link>
               <Link href="/#metodo" className="hover:text-white transition-colors">
                 Método
               </Link>
