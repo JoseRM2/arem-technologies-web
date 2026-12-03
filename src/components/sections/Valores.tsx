@@ -39,7 +39,10 @@ const valores = [
 
 export function Valores() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center py-20 overflow-hidden animate-gradient-bg" id="valores">
+    <section
+      className="relative py-24 flex items-center justify-center overflow-hidden animate-gradient-bg"
+      id="valores"
+    >
       {/* Background Effect */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
@@ -84,26 +87,6 @@ export function Valores() {
           ))}
         </div>
       </div>
-
-      <style dangerouslySetInnerHTML={{__html: `
-        @keyframes gradient-bg {
-          0% { background-position: 0% 50%; }
-          50% { background-position: 100% 50%; }
-          100% { background-position: 0% 50%; }
-        }
-        @keyframes pulse-slow {
-          0%, 100% { opacity: 0.1; transform: scale(1); }
-          50% { opacity: 0.2; transform: scale(1.1); }
-        }
-        .animate-gradient-bg {
-          background: linear-gradient(-45deg, #0a0b16, #131428, #0e264a, #0c1938);
-          background-size: 400% 400%;
-          animation: gradient-bg 15s ease infinite;
-        }
-        .animate-pulse-slow {
-          animation: pulse-slow 8s ease-in-out infinite;
-        }
-      `}} />
     </section>
   );
 }

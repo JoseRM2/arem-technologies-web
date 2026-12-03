@@ -1,51 +1,97 @@
+import Link from "next/link";
+import { Phone, MessageCircle } from "lucide-react";
+import { PHONE_DISPLAY, TEL_HREF, getWhatsAppUrl } from "@/lib/contact";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
-  
+
   return (
     <footer className="bg-[#131428] pt-20 pb-8">
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
           <div className="col-span-1 md:col-span-2 space-y-6">
-            <div className="flex flex-col items-start justify-center">
-              <span className="font-extrabold text-[52px] leading-none tracking-tighter text-white">AREM</span>
-              <span className="font-bold text-[10px] leading-[1] tracking-[0.25em] uppercase text-slate-400 ml-[2px] mt-[2px]">Technologies</span>
-            </div>
+            <Link href="/" className="flex flex-col items-start justify-center w-fit">
+              <span className="font-extrabold text-[52px] leading-none tracking-tighter text-white">
+                AREM
+              </span>
+              <span className="font-bold text-[10px] leading-[1] tracking-[0.25em] uppercase text-slate-400 ml-[2px] mt-[2px]">
+                Technologies
+              </span>
+            </Link>
             <p className="text-slate-400 text-sm font-medium max-w-sm leading-relaxed mt-4">
-              Creamos soluciones de software a medida que impulsan el futuro. Transformando ideas en realidad digital con IA y automatización.
+              Creamos soluciones de software a medida, automatización e inteligencia artificial que impulsan el futuro operativo de tu empresa, junto con herramientas locales como AREM PDF Studio.
             </p>
           </div>
-          
+
           <div>
             <h4 className="text-white font-bold mb-6">Explorar</h4>
-            <div className="flex flex-col gap-4 text-sm font-sans font-medium text-slate-400">
-              <a href="#metodo" className="hover:text-white transition-colors">Método</a>
-              <a href="#soluciones" className="hover:text-white transition-colors">Soluciones</a>
-              <a href="#valores" className="hover:text-white transition-colors">Valores</a>
+            <div className="flex flex-col gap-3 text-sm font-sans font-medium text-slate-400">
+              <Link href="/#productos" className="hover:text-white transition-colors">
+                Productos
+              </Link>
+              <Link
+                href="/productos/pdf-studio"
+                className="hover:text-[#5bb0ff] text-slate-300 transition-colors"
+              >
+                AREM PDF Studio
+              </Link>
+              <Link href="/#metodo" className="hover:text-white transition-colors">
+                Método
+              </Link>
+              <Link href="/#soluciones" className="hover:text-white transition-colors">
+                Soluciones
+              </Link>
+              <Link href="/#valores" className="hover:text-white transition-colors">
+                Valores
+              </Link>
+              <Link href="/#faq" className="hover:text-white transition-colors">
+                Preguntas Frecuentes
+              </Link>
+              <Link href="/auditoria" className="hover:text-white transition-colors">
+                Auditoría Gratuita
+              </Link>
             </div>
           </div>
 
           <div>
-            <h4 className="text-white font-bold mb-6">Contacto</h4>
+            <h4 className="text-white font-bold mb-6">Contacto Directo</h4>
             <div className="flex flex-col gap-4 text-sm font-sans font-medium text-slate-400">
-              <a href="mailto:contacto@arem.com" className="hover:text-white transition-colors flex items-center gap-2">
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                </svg>
-                contacto@arem.com
+              <a
+                href={TEL_HREF}
+                className="hover:text-white transition-colors flex items-center gap-2"
+              >
+                <Phone className="w-4 h-4 shrink-0" />
+                {PHONE_DISPLAY}
+              </a>
+              <a
+                href={getWhatsAppUrl(
+                  "Hola, me interesa conocer más sobre los servicios de AREM Technologies."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-emerald-400 transition-colors flex items-center gap-2"
+              >
+                <MessageCircle className="w-4 h-4 shrink-0" />
+                WhatsApp Directo
               </a>
               <p className="leading-relaxed">
-                Guadalajara, Jalisco<br/>México
+                Guadalajara, Jalisco
+                <br />
+                México
               </p>
             </div>
           </div>
         </div>
-        
+
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs font-sans font-medium text-slate-500">
           <p>© {currentYear} AREM Technologies. Todos los derechos reservados.</p>
           <div className="flex gap-6">
-            <a href="#" className="hover:text-slate-300">Privacidad</a>
-            <a href="#" className="hover:text-slate-300">Términos</a>
+            <Link href="/privacidad" className="hover:text-slate-300 transition-colors">
+              Aviso de Privacidad
+            </Link>
+            <Link href="/terminos" className="hover:text-slate-300 transition-colors">
+              Términos y Condiciones
+            </Link>
           </div>
         </div>
       </div>
