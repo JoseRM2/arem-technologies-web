@@ -52,39 +52,39 @@ export const metadata: Metadata = {
 
 const featurePillars = [
   {
-    title: "Asistencia GPS por Geocercas y Descansos",
+    title: "Asistencia GPS por Geocercas",
     description:
-      "Marcaje de Entrada, Descanso y Salida validado por GPS contra sedes autorizadas (fórmula Haversine). Control inteligente de 60 minutos acumulables en tramos, cooldown de 5 minutos contra dobles clics, salida protegida y justificación guiada de retardos reales.",
+      "Registro de entradas, descansos y salidas validado por geolocalización en zonas autorizadas, con control de incidencias y justificación de retardos.",
     icon: MapPin,
   },
   {
-    title: "Solicitudes LFT, Medios Días y Calendario",
+    title: "Vacaciones, Permisos y Calendario",
     description:
-      "Vacaciones, Vacaciones Pagadas (5–10 días), Extraordinarias proporcionales LFT, permisos con/sin goce e incapacidad. Soporta medios días (0.5), excluye fines de semana y feriados LFT/empresa, aplica anticipación de 10 días (excepción RH) y reembolsa saldos al cancelar.",
+      "Gestión de solicitudes de vacaciones, permisos e incapacidades conforme a la LFT y políticas internas, con calendario centralizado por área y rol.",
     icon: CalendarClock,
   },
   {
-    title: "Supervisión de Jefaturas y Faltas Automáticas",
+    title: "Supervisión de Jefaturas",
     description:
-      "Bandeja exclusiva para aprobar o rechazar solicitudes de subordinados directos con descuento automático de saldo. Monitor de asistencia en tiempo real con regla exacta por colaborador: cada 3 retardos se calcula automáticamente 1 falta.",
+      "Flujo de aprobación exclusivo para equipos a cargo y monitor de asistencia en tiempo real para dar seguimiento oportuno a incidencias.",
     icon: UserCheck,
   },
   {
-    title: "Panel RH, Expediente Digital y Muro Corporativo",
+    title: "Panel RH, Expedientes y Muro",
     description:
-      "Alta integral con cálculo LFT (< 1 año = 0 días), zonas geocercadas interactivas, documentos privados protegidos con URLs firmadas temporales y validación de Magic Bytes, comunicados programables con acuse de recibo obligatorio y exportación a Excel.",
+      "Directorio digital con expedientes privados, administración de sedes, comunicados internos con acuse de recibo y exportación de reportes a Excel.",
     icon: FolderLock,
   },
   {
-    title: "4 Roles, Seguridad Activa y Consola Admin",
+    title: "Roles, Seguridad y Administración",
     description:
-      "Colaborador, Jefatura, Recursos Humanos y Administrador técnico oculto. Bloqueo inmediato en bajas (login, middleware y sesión), cierre por inactividad, cabeceras CSP/HSTS/X-Frame-Options, rate limiting, bitácora con IP/hora CDMX e importación masiva desde Excel (49 columnas).",
+      "Control de accesos por perfil, bloqueo inmediato en bajas, bitácora de auditoría, reporte de incidencias y carga masiva de plantilla.",
     icon: ShieldCheck,
   },
   {
-    title: "Automatizaciones Diarias (8:00 AM CDMX)",
+    title: "Automatizaciones Operativas",
     description:
-      "Cron diario automático sin intervención manual: felicitaciones segmentadas de cumpleaños y aniversarios sin duplicados, abono automático de vacaciones LFT por antigüedad (12 a 22+ días compensando saldos negativos) y depuración de comunicados vencidos.",
+      "Actualización automática de saldos por aniversario, publicaciones de celebraciones internas y depuración programada de comunicados.",
     icon: Users,
   },
 ];
@@ -102,22 +102,22 @@ const comparisonRows = [
   },
   {
     feature: "Reglas LFT México nativas",
-    arem: "Medios días (0.5), saldos negativos, abono por aniversario y 3 retardos = 1 falta",
+    arem: "Cumplimiento LFT y reglas configurables según las políticas de tu empresa",
     traditional: "Plantillas genéricas o pensadas para otros países",
   },
   {
     feature: "Control de asistencia GPS y descansos",
-    arem: "Geocercas Haversine, descanso acumulable de 60 min y salida protegida",
+    arem: "Asistencia GPS por geocercas, control de descansos y justificación guiada",
     traditional: "Checador básico o módulos extra por separado",
   },
   {
     feature: "Seguridad y privacidad de expedientes",
-    arem: "RLS en PostgreSQL, URLs firmadas temporales, Magic Bytes y bitácora IP/CDMX",
+    arem: "Aislamiento de datos por empresa, expedientes privados y bitácora de auditoría",
     traditional: "Sin visibilidad de base de datos ni reglas técnicas propias",
   },
   {
     feature: "Adaptación y soporte",
-    arem: "Flujos ajustados a tu empresa y trato directo por WhatsApp",
+    arem: "Adaptaciones incluidas en SaaS o desarrollo 100% a medida + soporte por WhatsApp",
     traditional: "Procesos rígidos y soporte lento por tickets",
   },
 ];
@@ -269,7 +269,7 @@ export default function ManejoPersonalPage() {
                 Dashboard Ejecutivo y Alertas
               </h3>
               <p className="text-slate-600 text-sm font-medium leading-relaxed">
-                Acceso en un clic a marcaje de jornada, saldo actualizado de vacaciones (medios días y saldos negativos), pendientes por resolver y avisos recientes.
+                Acceso rápido a marcaje de jornada, saldo actualizado de vacaciones, pendientes por atender y avisos recientes de la empresa.
               </p>
             </div>
 
@@ -287,7 +287,7 @@ export default function ManejoPersonalPage() {
                 Asistencia GPS y Geocercas
               </h3>
               <p className="text-slate-600 text-sm font-medium leading-relaxed">
-                Validación geográfica en tiempo real contra sedes autorizadas, monitoreo espacial de cobertura, control de 3 retardos = 1 falta y justificación directa.
+                Validación geográfica en tiempo real frente a sedes autorizadas, monitoreo de cobertura, control de incidencias y justificación directa.
               </p>
             </div>
 
@@ -305,7 +305,7 @@ export default function ManejoPersonalPage() {
                 Muro Corporativo y Acuses
               </h3>
               <p className="text-slate-600 text-sm font-medium leading-relaxed">
-                Comunicados oficiales segmentados por empresa o área con programación de publicación/eliminación, reacciones, comentarios moderados y acuse de recibo.
+                Comunicados oficiales segmentados por empresa o área con programación de publicaciones, reacciones, comentarios y acuse de recibo.
               </p>
             </div>
           </div>
@@ -317,13 +317,13 @@ export default function ManejoPersonalPage() {
         <div className="max-w-7xl mx-auto px-4">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3">
-              Arquitectura Empresarial
+              Módulos Principales
             </div>
             <h2 className="text-3xl md:text-5xl font-bold text-[#131428] tracking-tight mb-4">
-              Módulos completos diseñados para la operación en México
+              Todo lo esencial para gestionar tu plantilla
             </h2>
             <p className="text-slate-600 text-base md:text-lg font-medium">
-              Construida sobre Next.js con App Router y Server Actions, PostgreSQL con Row Level Security (Supabase), Storage privado y automatizaciones diarias a las 8:00 AM CDMX.
+              Módulos claros y adaptables a las políticas de Recursos Humanos y operación de tu empresa.
             </p>
           </div>
 
@@ -376,7 +376,7 @@ export default function ManejoPersonalPage() {
                   </span>
                 </div>
                 <p className="text-slate-500 text-sm md:text-base font-medium mb-6">
-                  Plataforma administrada llave en mano con todos los módulos activos, seguridad RLS y respaldos incluidos.
+                  Plataforma administrada llave en mano con todos los módulos activos y adaptaciones menores incluidas para ajustarse a tus reglas de negocio.
                 </p>
 
                 <div className="pb-6 mb-6 border-b border-slate-200">
@@ -400,11 +400,11 @@ export default function ManejoPersonalPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-[#0F62AC] shrink-0 mt-0.5" />
-                    Base de datos PostgreSQL con RLS, almacenamiento privado y cron diario automatizado
+                    Incluye adaptaciones menores según las reglas de negocio de tu empresa (políticas de asistencia, solicitudes, feriados y aprobaciones)
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-[#0F62AC] shrink-0 mt-0.5" />
-                    Importación inicial masiva desde Excel (49 columnas) y soporte continuo
+                    Carga inicial de tu plantilla desde Excel, respaldos automáticos y soporte continuo
                   </li>
                 </ul>
               </div>

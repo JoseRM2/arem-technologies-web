@@ -198,32 +198,32 @@ export function Products() {
 
                 <p className="text-slate-300 text-base md:text-lg font-medium leading-relaxed">
                   Controla asistencia validada por{" "}
-                  <strong className="text-white">geocercas GPS (Haversine)</strong>, vacaciones y permisos conforme a la LFT, descansos acumulables, muro corporativo, expedientes privados y automatizaciones diarias en un solo ecosistema seguro.
+                  <strong className="text-white">geocercas GPS</strong>, vacaciones y permisos conforme a la LFT, descansos, muro corporativo, expedientes privados y automatizaciones en un solo ecosistema seguro, con adaptaciones a tus reglas de negocio.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-blue-50 font-medium">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Asistencia GPS y descanso inteligente
+                    Asistencia GPS por geocercas y descansos
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Vacaciones LFT, medios días y feriados
+                    Vacaciones LFT, permisos y calendario
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    4 roles, RLS y bitácora de auditoría
+                    Roles por área, seguridad y auditoría
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Muro, expedientes y cron 8:00 AM CDMX
+                    Muro, expedientes y reglas adaptables
                   </div>
                 </div>
 
                 {/* Value Chips */}
                 <div className="flex flex-wrap gap-2.5 pt-1">
                   <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
-                    SaaS: $25,000 + IVA / mes
+                    SaaS: $25,000 + IVA / mes (incluye ajustes menores)
                   </span>
                   <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
                     Opción A Medida + Propiedad del Código
