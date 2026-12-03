@@ -75,41 +75,31 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
                   {item.label}
                 </Link>
               ))}
-              <a
-                href={getWhatsAppUrl(
-                  "Hola, me gustaría agendar una asesoría con AREM Technologies."
-                )}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#0F62AC] hover:bg-[#0A4B85] text-white rounded-full px-5 py-2.5 text-sm font-semibold transition-all shadow-md shadow-[#0F62AC]/20"
-              >
-                <MessageCircle className="w-4 h-4" />
-                WhatsApp
-              </a>
             </nav>
           )}
 
           {hideLinks && (
-            <div className="hidden sm:flex items-center gap-3">
+            <div className="hidden sm:flex items-center gap-6">
               <Link
-                href="/productos/pdf-studio"
+                href="/#productos"
                 className={`text-sm font-semibold transition-colors ${
                   scrolled
                     ? "text-slate-600 hover:text-[#0F62AC]"
                     : "text-slate-300 hover:text-white"
                 }`}
               >
-                AREM PDF Studio
+                Productos
               </Link>
-              <a
-                href={getWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#0F62AC] hover:bg-[#0A4B85] text-white rounded-full px-5 py-2.5 text-sm font-semibold transition-all"
+              <Link
+                href="/auditoria"
+                className={`text-sm font-semibold transition-colors ${
+                  scrolled
+                    ? "text-slate-600 hover:text-[#0F62AC]"
+                    : "text-slate-300 hover:text-white"
+                }`}
               >
-                <MessageCircle className="w-4 h-4" />
-                WhatsApp
-              </a>
+                Auditoría Gratuita
+              </Link>
             </div>
           )}
 
