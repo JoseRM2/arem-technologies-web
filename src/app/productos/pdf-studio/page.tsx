@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   title: "AREM PDF Studio | Editor PDF Profesional 100% Local (Zero-Cloud)",
   description:
     "Suite de escritorio nativa para editar texto WYSIWYG, censurar con seguridad forense, cifrar con AES-256, aplicar OCR offline y convertir documentos sin subir archivos a la nube. Licencias desde $150 MXN + IVA/mes o pago único.",
+  alternates: {
+    canonical: "/productos/pdf-studio",
+  },
   keywords: [
     "AREM PDF Studio",
     "editor PDF escritorio México",

@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Auditoría Gratuita de Procesos y Automatización",
   description:
     "Solicita un diagnóstico operativo inicial sin costo ni compromiso con AREM Technologies para detectar cuellos de botella y oportunidades de automatización.",
+  alternates: {
+    canonical: "/auditoria",
+  },
 };
 
 const auditSteps = [

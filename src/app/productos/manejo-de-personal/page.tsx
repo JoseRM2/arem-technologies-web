@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   title: "Plataforma de Manejo de Personal | Asistencia GPS, RH y LFT México",
   description:
     "Sistema corporativo de manejo de personal con asistencia GPS por geocercas, vacaciones LFT automáticas, muro corporativo, expedientes privados y 4 niveles de seguridad. Disponible en SaaS ($25,000 + IVA/mes) o desarrollo a medida con propiedad del código.",
+  alternates: {
+    canonical: "/productos/manejo-de-personal",
+  },
   keywords: [
     "plataforma manejo de personal México",
     "control de asistencia GPS geocercas",

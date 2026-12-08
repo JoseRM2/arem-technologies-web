@@ -90,11 +90,17 @@ export async function generateMetadata({
   if (!detail) {
     return {
       title: "Servicio Especializado",
+      alternates: {
+        canonical: `/servicios/${slug}`,
+      },
     };
   }
   return {
     title: detail.title,
     description: detail.description,
+    alternates: {
+      canonical: `/servicios/${slug}`,
+    },
   };
 }
 

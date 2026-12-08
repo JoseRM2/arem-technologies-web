@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Aviso de Privacidad",
   description:
     "Aviso de Privacidad Integral de AREM Technologies conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (México).",
+  alternates: {
+    canonical: "/privacidad",
+  },
 };
 
 export default function PrivacidadPage() {

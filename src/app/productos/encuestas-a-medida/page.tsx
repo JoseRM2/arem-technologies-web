@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   title: "Encuestas a Medida | Evaluación de Procesos, 360° y Dashboards",
   description:
     "Plataforma de encuestas corporativas a medida para evaluación de procesos internos y evaluación 360°, con carga de batería de preguntas propia, formulación a solicitud, Dashboards directivos y reportes PDF desde $35,000 + IVA (uso de hasta 3 meses).",
+  alternates: {
+    canonical: "/productos/encuestas-a-medida",
+  },
   keywords: [
     "encuestas a medida empresas",
     "evaluación de procesos internos",

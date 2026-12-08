@@ -1,7 +1,7 @@
 export const PHONE_RAW = "525667553250";
 export const PHONE_DISPLAY = "+52 56 6755 3250";
 export const TEL_HREF = `tel:+${PHONE_RAW}`;
-export const SITE_URL = "https://aremtech.com.mx";
+export const SITE_URL = "https://www.aremtech.com.mx";
 
 export function getWhatsAppUrl(message?: string): string {
   const defaultMessage =

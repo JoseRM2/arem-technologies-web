@@ -9,6 +9,9 @@ export const metadata: Metadata = {
   title: "Términos y Condiciones",
   description:
     "Términos y condiciones de uso del sitio web, servicios de desarrollo y licenciamiento de software de AREM Technologies en Guadalajara, Jalisco, México.",
+  alternates: {
+    canonical: "/terminos",
+  },
 };
 
 export default function TerminosPage() {
