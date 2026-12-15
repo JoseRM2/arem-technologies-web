@@ -157,7 +157,7 @@ export default function PdfStudioPage() {
       <Navbar />
 
       {/* Dark Hero */}
-      <section className="relative w-full pt-32 pb-20 md:pb-28 overflow-hidden animate-gradient-bg">
+      <section className="relative w-full pt-24 sm:pt-32 pb-14 md:pb-24 overflow-hidden animate-gradient-bg">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
           <div className="absolute top-0 right-0 m-auto h-[450px] w-[450px] rounded-full bg-[#0F62AC] opacity-20 blur-[140px]"></div>
@@ -166,47 +166,47 @@ export default function PdfStudioPage() {
         <div className="max-w-7xl mx-auto px-4 relative z-10">
           <Link
             href="/"
-            className="inline-flex items-center text-white text-sm font-semibold hover:bg-white/15 mb-8 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md transition-colors"
+            className="inline-flex items-center text-white text-sm font-semibold hover:bg-white/15 mb-6 sm:mb-8 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md transition-colors"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Volver al Inicio
           </Link>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div className="lg:col-span-6 text-white space-y-6">
-              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-xs font-bold uppercase tracking-wider">
-                <Lock className="w-3.5 h-3.5 text-[#3898EC]" />
-                Suite de Escritorio Nativa · Zero-Cloud
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
+                <Lock className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
+                <span>Suite de Escritorio Nativa · Zero-Cloud</span>
               </div>
 
-              <h1 className="text-4xl md:text-6xl font-sans font-bold tracking-tight leading-[1.08]">
+              <h1 className="text-3xl sm:text-4xl md:text-6xl font-sans font-bold tracking-tight leading-[1.08]">
                 AREM PDF Studio
               </h1>
 
-              <p className="text-slate-300 text-base md:text-xl font-medium leading-relaxed">
+              <p className="text-slate-300 text-sm sm:text-base md:text-xl font-medium leading-relaxed">
                 Visualiza, edita texto directamente sobre el documento, censura datos sensibles de forma irreversible, aplica OCR y convierte archivos{" "}
                 <strong className="text-white">sin subir un solo byte a la nube</strong>.
               </p>
 
-              <div className="flex flex-wrap gap-3 text-xs sm:text-sm font-semibold text-blue-100">
-                <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10">
+              <div className="flex flex-wrap gap-2 sm:gap-3 text-xs sm:text-sm font-semibold text-blue-100">
+                <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">
                   Desde $150 MXN + IVA / mes
                 </span>
-                <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10">
+                <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">
                   Licencia perpetua disponible
                 </span>
-                <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10">
+                <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10">
                   Tema claro y oscuro
                 </span>
               </div>
 
-              <div className="flex flex-col sm:flex-row gap-4 pt-2">
-                <a href="#planes">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-2">
+                <a href="#planes" className="w-full sm:w-auto">
                   <Button
                     size="lg"
-                    className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-14 px-8 rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
+                    className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-12 sm:h-14 px-5 sm:px-8 text-sm sm:text-base rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
                   >
-                    Ver planes y precios <ArrowRight className="ml-2 w-4 h-4" />
+                    Ver planes y precios <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
                   </Button>
                 </a>
                 <a
@@ -215,13 +215,14 @@ export default function PdfStudioPage() {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="w-full sm:w-auto"
                 >
                   <Button
                     size="lg"
                     variant="outline"
-                    className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-14 px-8 rounded-full cursor-pointer"
+                    className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-12 sm:h-14 px-5 sm:px-8 text-sm sm:text-base rounded-full cursor-pointer"
                   >
-                    <MessageCircle className="mr-2 w-5 h-5 text-[#25D366]" />
+                    <MessageCircle className="mr-2 w-5 h-5 text-[#25D366] shrink-0" />
                     Solicitar Demo por WhatsApp
                   </Button>
                 </a>
@@ -245,19 +246,19 @@ export default function PdfStudioPage() {
       </section>
 
       {/* Product Screenshots Showcase */}
-      <section className="py-16 md:py-20 bg-slate-50">
+      <section className="py-14 sm:py-16 md:py-20 bg-slate-50">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center max-w-2xl mx-auto mb-12">
+          <div className="text-center max-w-2xl mx-auto mb-10 sm:mb-12">
             <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3">
               Interfaz Real
             </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#131428] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#131428] tracking-tight">
               Rápido desde que abres la aplicación
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="bg-white rounded-[2rem] border border-slate-200 p-5 md:p-6 shadow-sm">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
+            <div className="bg-white rounded-3xl sm:rounded-[2rem] border border-slate-200 p-4 sm:p-5 md:p-6 shadow-sm">
               <div className="rounded-2xl overflow-hidden border border-slate-200 mb-5">
                 <Image
                   src="/pdf-studio-welcome.jpg"
@@ -275,7 +276,7 @@ export default function PdfStudioPage() {
               </p>
             </div>
 
-            <div className="bg-white rounded-[2rem] border border-slate-200 p-5 md:p-6 shadow-sm">
+            <div className="bg-white rounded-3xl sm:rounded-[2rem] border border-slate-200 p-4 sm:p-5 md:p-6 shadow-sm">
               <div className="rounded-2xl overflow-hidden border border-slate-200 mb-5">
                 <Image
                   src="/pdf-studio-editor.jpg"
@@ -297,25 +298,25 @@ export default function PdfStudioPage() {
       </section>
 
       {/* Feature Pillars */}
-      <section className="py-20 bg-white">
+      <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center max-w-3xl mx-auto mb-14">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-14">
             <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3">
               Capacidades Completas
             </div>
-            <h2 className="text-3xl md:text-5xl font-bold text-[#131428] tracking-tight mb-4">
+            <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold text-[#131428] tracking-tight mb-4">
               Todo lo que tu operación necesita en un solo lugar
             </h2>
-            <p className="text-slate-600 text-base md:text-lg font-medium">
+            <p className="text-slate-600 text-sm sm:text-base md:text-lg font-medium">
               Construido desde cero con tecnología nativa de alto rendimiento, sin depender de SDKs comerciales costosos ni servidores externos.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
             {featurePillars.map((pillar) => (
               <div
                 key={pillar.title}
-                className="bg-slate-50/70 border border-slate-100 rounded-[2rem] p-7 hover:shadow-md hover:-translate-y-1 transition-all duration-300"
+                className="bg-slate-50/70 border border-slate-100 rounded-3xl sm:rounded-[2rem] p-5 sm:p-7 hover:shadow-md hover:-translate-y-1 transition-all duration-300"
               >
                 <div className="w-12 h-12 rounded-2xl bg-white shadow-sm text-[#0F62AC] flex items-center justify-center mb-5">
                   <pillar.icon className="w-6 h-6" />
@@ -336,22 +337,55 @@ export default function PdfStudioPage() {
       <PdfStudioPricing />
 
       {/* Value Comparison (without naming competitors) */}
-      <section className="py-20 bg-white">
+      <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-5xl mx-auto px-4">
-          <div className="text-center max-w-3xl mx-auto mb-12">
+          <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
             <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3">
               Comparativa de Inversión
             </div>
-            <h2 className="text-3xl md:text-4xl font-bold text-[#131428] tracking-tight mb-4">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#131428] tracking-tight mb-4">
               ¿Por qué cambiar de una suite PDF tradicional por suscripción?
             </h2>
-            <p className="text-slate-600 text-base md:text-lg font-medium">
+            <p className="text-slate-600 text-sm sm:text-base md:text-lg font-medium">
               Las suites PDF empresariales más conocidas suelen exigir rentas altas por usuario y almacenamiento en la nube. Con AREM PDF Studio recuperas el control de tus costos y de tu privacidad.
             </p>
           </div>
 
-          <div className="overflow-x-auto rounded-[2rem] border border-slate-200 shadow-sm">
-            <table className="w-full text-left border-collapse min-w-[600px]">
+          {/* Mobile Stacked Cards */}
+          <div className="md:hidden space-y-4">
+            {comparisonRows.map((row) => (
+              <div
+                key={row.feature}
+                className="rounded-3xl border border-slate-200 bg-white p-5 shadow-sm space-y-3"
+              >
+                <div className="font-bold text-[#131428] text-base">
+                  {row.feature}
+                </div>
+                <div className="rounded-2xl bg-[#0F62AC]/10 p-3.5 text-sm font-semibold text-[#131428] flex items-start gap-2.5">
+                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <div>
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-[#0F62AC] mb-0.5">
+                      AREM PDF Studio
+                    </span>
+                    {row.arem}
+                  </div>
+                </div>
+                <div className="rounded-2xl bg-slate-50 p-3.5 text-sm font-medium text-slate-600 flex items-start gap-2.5">
+                  <X className="w-4 h-4 text-rose-500 shrink-0 mt-0.5" />
+                  <div>
+                    <span className="block text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-0.5">
+                      Suites tradicionales
+                    </span>
+                    {row.traditional}
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Desktop Table */}
+          <div className="hidden md:block overflow-x-auto rounded-[2rem] border border-slate-200 shadow-sm">
+            <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="bg-[#131428] text-white">
                   <th className="p-5 text-sm font-bold">Criterio</th>
@@ -390,41 +424,42 @@ export default function PdfStudioPage() {
       </section>
 
       {/* Final CTA */}
-      <section className="pb-20 px-4 bg-white">
-        <div className="max-w-5xl mx-auto bg-[#131428] rounded-[2.5rem] p-8 md:p-14 text-center text-white relative overflow-hidden shadow-2xl">
+      <section className="pb-16 sm:pb-20 px-4 bg-white">
+        <div className="max-w-5xl mx-auto bg-[#131428] rounded-3xl md:rounded-[2.5rem] p-6 sm:p-8 md:p-14 text-center text-white relative overflow-hidden shadow-2xl">
           <div className="absolute top-0 right-0 w-64 h-64 bg-[#0F62AC] rounded-full blur-[100px] opacity-25 pointer-events-none"></div>
-          <div className="relative z-10 max-w-2xl mx-auto space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold tracking-tight">
+          <div className="relative z-10 max-w-2xl mx-auto space-y-5 sm:space-y-6">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight">
               Equipa a tu empresa hoy sin pagar rentas excesivas
             </h2>
-            <p className="text-slate-300 text-base md:text-lg font-medium">
+            <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium">
               Agenda una demostración rápida en vivo o solicita tu paquete de licencias directamente por WhatsApp o llamada al{" "}
               <a href={TEL_HREF} className="text-white underline hover:text-[#3898EC]">
                 {PHONE_DISPLAY}
               </a>
               .
             </p>
-            <div className="flex flex-col sm:flex-row justify-center gap-4 pt-2">
+            <div className="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 pt-2">
               <a
                 href={getWhatsAppUrl(
                   "Hola, quiero agendar una demo o contratar licencias de AREM PDF Studio."
                 )}
                 target="_blank"
                 rel="noopener noreferrer"
+                className="w-full sm:w-auto"
               >
                 <Button
                   size="lg"
-                  className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-14 px-8 rounded-full cursor-pointer"
+                  className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-12 sm:h-14 px-5 sm:px-8 text-sm sm:text-base rounded-full cursor-pointer"
                 >
-                  <MessageCircle className="w-5 h-5 mr-2" />
+                  <MessageCircle className="w-5 h-5 mr-2 shrink-0" />
                   Cotizar por WhatsApp
                 </Button>
               </a>
-              <Link href="/auditoria">
+              <Link href="/auditoria" className="w-full sm:w-auto">
                 <Button
                   size="lg"
                   variant="outline"
-                  className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-bold h-14 px-8 rounded-full cursor-pointer"
+                  className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-bold h-12 sm:h-14 px-5 sm:px-8 text-sm sm:text-base rounded-full cursor-pointer"
                 >
                   También necesito software a medida
                 </Button>

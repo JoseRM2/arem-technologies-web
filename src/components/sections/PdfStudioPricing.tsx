@@ -128,21 +128,21 @@ export function PdfStudioPricing() {
   const [cycle, setCycle] = useState<BillingCycle>("anual");
 
   return (
-    <section className="py-20 md:py-24 bg-slate-50" id="planes">
+    <section className="py-14 sm:py-20 md:py-24 bg-slate-50" id="planes">
       <div className="max-w-7xl mx-auto px-4 w-full">
-        <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-4">
+        <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-12">
+          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3 sm:mb-4">
             Licenciamiento Transparente
           </div>
-          <h2 className="text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-5 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-4 sm:mb-5 tracking-tight">
             Elige cómo licenciar tu equipo
           </h2>
-          <p className="text-slate-600 text-base md:text-lg font-medium leading-relaxed">
+          <p className="text-slate-600 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
             Precios claros en pesos mexicanos (MXN + IVA), sin letras chiquitas ni suscripciones infladas. Escoge pago mensual, anual con 2 meses gratis o licencia perpetua.
           </p>
 
           {/* Billing Toggle */}
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 bg-white p-2 rounded-2xl sm:rounded-full border border-slate-200 shadow-sm mt-8">
+          <div className="grid grid-cols-3 sm:inline-flex items-stretch sm:items-center justify-center gap-1.5 sm:gap-2 bg-white p-1.5 sm:p-2 rounded-2xl sm:rounded-full border border-slate-200 shadow-sm mt-6 sm:mt-8 w-full sm:w-auto">
             {billingOptions.map((option) => {
               const active = cycle === option.id;
               return (
@@ -150,7 +150,7 @@ export function PdfStudioPricing() {
                   key={option.id}
                   type="button"
                   onClick={() => setCycle(option.id)}
-                  className={`px-5 py-2.5 rounded-xl sm:rounded-full text-sm font-bold transition-all inline-flex items-center gap-2 cursor-pointer ${
+                  className={`px-2 sm:px-5 py-2.5 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold transition-all inline-flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 cursor-pointer ${
                     active
                       ? "bg-[#131428] text-white shadow-md"
                       : "text-slate-600 hover:bg-slate-100"
@@ -159,7 +159,7 @@ export function PdfStudioPricing() {
                   <span>{option.label}</span>
                   {option.badge && (
                     <span
-                      className={`text-[10px] uppercase tracking-wider px-2 py-0.5 rounded-full font-bold ${
+                      className={`text-[9px] sm:text-[10px] uppercase tracking-wider px-1.5 sm:px-2 py-0.5 rounded-full font-bold leading-none ${
                         active
                           ? "bg-[#0F62AC] text-white"
                           : "bg-emerald-100 text-emerald-700"
@@ -175,7 +175,7 @@ export function PdfStudioPricing() {
         </div>
 
         {/* Pricing Cards */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-6 items-stretch">
           {plans.map((plan) => {
             const current = plan.prices[cycle];
             const waText = `Hola, me interesa cotizar la licencia ${plan.name} (${plan.seats}) de AREM PDF Studio en modalidad ${cycle}.`;
@@ -183,7 +183,7 @@ export function PdfStudioPricing() {
             return (
               <div
                 key={plan.id}
-                className={`relative rounded-[2.25rem] p-8 flex flex-col justify-between transition-all duration-300 ${
+                className={`relative rounded-3xl sm:rounded-[2.25rem] p-6 sm:p-8 flex flex-col justify-between transition-all duration-300 ${
                   plan.popular
                     ? "bg-[#131428] text-white border-2 border-[#0F62AC] shadow-2xl shadow-[#0F62AC]/15"
                     : "bg-white text-[#131428] border border-slate-200 shadow-sm hover:shadow-lg"
@@ -219,7 +219,7 @@ export function PdfStudioPricing() {
                   {/* Price */}
                   <div className="pb-6 mb-6 border-b border-current/10">
                     <div className="flex items-baseline gap-2 flex-wrap">
-                      <span className="text-4xl md:text-5xl font-extrabold tracking-tight">
+                      <span className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight">
                         {current.amount}
                       </span>
                       <span
@@ -271,10 +271,15 @@ export function PdfStudioPricing() {
                   </ul>
                 </div>
 
-                <a href={getWhatsAppUrl(waText)} target="_blank" rel="noopener noreferrer">
+                <a
+                  href={getWhatsAppUrl(waText)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="block w-full"
+                >
                   <Button
                     size="lg"
-                    className={`w-full h-13 rounded-2xl font-bold text-sm cursor-pointer transition-all ${
+                    className={`w-full h-12 sm:h-13 rounded-2xl font-bold text-sm cursor-pointer transition-all ${
                       plan.popular
                         ? "bg-[#0F62AC] hover:bg-[#0A4B85] text-white shadow-lg shadow-[#0F62AC]/25"
                         : "bg-[#131428] hover:bg-[#1d1f3d] text-white"

@@ -6,12 +6,12 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#131428] pt-20 pb-8">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
-          <div className="col-span-1 md:col-span-2 space-y-6">
+    <footer className="bg-[#131428] pt-14 md:pt-20 pb-24 md:pb-8">
+      <div className="max-w-7xl mx-auto px-5 sm:px-6">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-10 md:mb-16">
+          <div className="col-span-1 md:col-span-2 space-y-4 sm:space-y-6">
             <Link href="/" className="flex flex-col items-start justify-center w-fit">
-              <span className="font-extrabold text-[52px] leading-none tracking-tighter text-white">
+              <span className="font-extrabold text-[38px] md:text-[52px] leading-none tracking-tighter text-white">
                 AREM
               </span>
               <span className="font-bold text-[10px] leading-[1] tracking-[0.25em] uppercase text-slate-400 ml-[2px] mt-[2px]">

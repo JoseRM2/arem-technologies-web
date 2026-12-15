@@ -17,23 +17,23 @@ export const metadata: Metadata = {
 export default function PrivacidadPage() {
   return (
     <main className="min-h-screen flex flex-col w-full bg-slate-50 selection:bg-[#0F62AC] selection:text-white">
-      <Navbar hideLinks />
-      <section className="relative w-full flex-grow pt-32 pb-20 px-4">
+      <Navbar hideLinks lightSurface />
+      <section className="relative w-full flex-grow pt-24 sm:pt-32 pb-16 px-4">
         <div className="max-w-4xl mx-auto w-full">
           <Link
             href="/"
-            className="inline-flex items-center text-[#0F62AC] font-bold hover:underline mb-8"
+            className="inline-flex items-center text-[#0F62AC] font-bold hover:underline mb-6 sm:mb-8 text-sm sm:text-base"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Volver al Inicio
           </Link>
 
-          <article className="bg-white border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-[2.5rem] p-8 md:p-14 space-y-6 text-slate-600 text-sm md:text-base leading-relaxed">
+          <article className="bg-white border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-3xl md:rounded-[2.5rem] p-6 sm:p-8 md:p-14 space-y-6 text-slate-600 text-sm md:text-base leading-relaxed">
             <div>
               <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3">
                 Documentación Legal
               </div>
-              <h1 className="text-3xl md:text-4xl font-bold text-[#131428] tracking-tight">
+              <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#131428] tracking-tight">
                 Aviso de Privacidad Integral
               </h1>
               <p className="text-xs text-slate-400 mt-2">

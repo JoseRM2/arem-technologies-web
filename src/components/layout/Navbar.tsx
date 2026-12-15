@@ -15,7 +15,13 @@ const navLinks = [
   { href: "/#contacto", label: "Contacto" },
 ];
 
-export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
+export function Navbar({
+  hideLinks = false,
+  lightSurface = false,
+}: {
+  hideLinks?: boolean;
+  lightSurface?: boolean;
+}) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -27,32 +33,34 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  const isSolid = scrolled || lightSurface;
+
   return (
     <motion.header
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.5 }}
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/95 backdrop-blur-md shadow-sm py-4"
-          : "bg-transparent py-6"
+        isSolid
+          ? "bg-white/95 backdrop-blur-md shadow-sm py-3 md:py-4"
+          : "bg-transparent py-3.5 md:py-6"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
         <Link
           href="/"
           className="flex flex-col items-start justify-center cursor-pointer hover:opacity-80 transition-opacity"
         >
           <span
-            className={`font-extrabold text-[36px] md:text-[40px] leading-none tracking-tighter ${
-              scrolled ? "text-[#131428]" : "text-white"
+            className={`font-extrabold text-[30px] sm:text-[36px] md:text-[40px] leading-none tracking-tighter ${
+              isSolid ? "text-[#131428]" : "text-white"
             }`}
           >
             AREM
           </span>
           <span
             className={`font-bold text-[8px] leading-[1] tracking-[0.25em] uppercase ${
-              scrolled ? "text-slate-600" : "text-slate-300"
+              isSolid ? "text-slate-600" : "text-slate-300"
             } ml-[2px] mt-[1px]`}
           >
             Technologies
@@ -67,7 +75,7 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
                   key={item.href}
                   href={item.href}
                   className={`text-sm font-semibold transition-colors ${
-                    scrolled
+                    isSolid
                       ? "text-slate-600 hover:text-[#0F62AC]"
                       : "text-slate-300 hover:text-white"
                   }`}
@@ -83,7 +91,7 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
               <Link
                 href="/#productos"
                 className={`text-sm font-semibold transition-colors ${
-                  scrolled
+                  isSolid
                     ? "text-slate-600 hover:text-[#0F62AC]"
                     : "text-slate-300 hover:text-white"
                 }`}
@@ -93,7 +101,7 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
               <Link
                 href="/auditoria"
                 className={`text-sm font-semibold transition-colors ${
-                  scrolled
+                  isSolid
                     ? "text-slate-600 hover:text-[#0F62AC]"
                     : "text-slate-300 hover:text-white"
                 }`}
@@ -109,7 +117,7 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label={mobileOpen ? "Cerrar menú" : "Abrir menú"}
             className={`lg:hidden p-2.5 rounded-xl border transition-colors ${
-              scrolled
+              isSolid
                 ? "border-slate-200 text-[#131428] bg-white hover:bg-slate-100"
                 : "border-white/15 text-white bg-white/10 hover:bg-white/20"
             }`}
@@ -127,9 +135,9 @@ export function Navbar({ hideLinks = false }: { hideLinks?: boolean }) {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="lg:hidden mx-4 mt-3 rounded-3xl bg-[#131428] border border-white/10 shadow-2xl p-6 text-white"
+            className="lg:hidden mx-4 mt-3 max-h-[calc(100dvh-5.5rem)] overflow-y-auto rounded-3xl bg-[#131428] border border-white/10 shadow-2xl p-5 text-white"
           >
-            <div className="flex flex-col gap-3">
+            <div className="flex flex-col gap-2">
               {navLinks.map((item) => (
                 <Link
                   key={item.href}

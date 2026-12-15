@@ -123,26 +123,26 @@ export default async function ServicioPage({
 
   return (
     <main className="min-h-screen flex flex-col w-full bg-slate-50 selection:bg-[#0F62AC] selection:text-white">
-      <Navbar hideLinks />
-      <section className="relative w-full flex-grow flex items-center justify-center pt-32 pb-20 px-4 min-h-screen">
+      <Navbar hideLinks lightSurface />
+      <section className="relative w-full flex-grow flex items-center justify-center pt-24 sm:pt-32 pb-16 px-4">
         <div className="max-w-4xl mx-auto w-full">
           <Link
             href="/"
-            className="inline-flex items-center text-[#0F62AC] font-bold hover:underline mb-8"
+            className="inline-flex items-center text-[#0F62AC] font-bold hover:underline mb-6 sm:mb-8 text-sm sm:text-base"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Volver al Inicio
           </Link>
 
-          <div className="bg-white border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-[2.5rem] p-8 md:p-16">
+          <div className="bg-white border border-slate-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] rounded-3xl md:rounded-[2.5rem] p-6 sm:p-8 md:p-16">
             <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-4">
               Servicio Detallado
             </div>
-            <h1 className="text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-8 tracking-tight">
+            <h1 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-6 sm:mb-8 tracking-tight">
               {detail.title}
             </h1>
 
-            <div className="space-y-6 text-slate-600 text-base md:text-lg leading-relaxed font-medium mb-12">
+            <div className="space-y-6 text-slate-600 text-sm sm:text-base md:text-lg leading-relaxed font-medium mb-10 sm:mb-12">
               <p>{detail.description}</p>
             </div>
 
@@ -174,30 +174,31 @@ export default async function ServicioPage({
               <h2 className="text-xl font-bold text-[#131428] mb-4">
                 ¿Listo para transformar tu operación?
               </h2>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
                 <a
                   href={getWhatsAppUrl(
                     `Hola, me interesa información sobre el servicio de ${detail.title} en AREM Technologies.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="w-full sm:w-auto"
                 >
                   <Button
                     size="lg"
-                    className="bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-14 px-8 rounded-xl transition-all shadow-md shadow-[#0F62AC]/20 w-full sm:w-auto cursor-pointer"
+                    className="bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-12 sm:h-14 px-5 sm:px-8 rounded-xl transition-all shadow-md shadow-[#0F62AC]/20 w-full sm:w-auto text-sm sm:text-base cursor-pointer"
                   >
-                    <MessageCircle className="w-5 h-5 mr-2" />
+                    <MessageCircle className="w-5 h-5 mr-2 shrink-0" />
                     Hablar por WhatsApp
                   </Button>
                 </a>
-                <Link href="/auditoria">
+                <Link href="/auditoria" className="w-full sm:w-auto">
                   <Button
                     size="lg"
                     variant="outline"
-                    className="border-slate-300 text-[#131428] hover:bg-slate-100 font-bold h-14 px-8 rounded-xl w-full sm:w-auto cursor-pointer"
+                    className="border-slate-300 text-[#131428] hover:bg-slate-100 font-bold h-12 sm:h-14 px-5 sm:px-8 rounded-xl w-full sm:w-auto text-sm sm:text-base cursor-pointer"
                   >
                     Solicitar Auditoría Gratuita{" "}
-                    <ArrowRight className="w-4 h-4 ml-2" />
+                    <ArrowRight className="w-4 h-4 ml-2 shrink-0" />
                   </Button>
                 </Link>
               </div>

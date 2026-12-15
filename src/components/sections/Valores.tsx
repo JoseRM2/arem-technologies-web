@@ -40,7 +40,7 @@ const valores = [
 export function Valores() {
   return (
     <section
-      className="relative py-24 flex items-center justify-center overflow-hidden animate-gradient-bg"
+      className="relative py-16 md:py-24 flex items-center justify-center overflow-hidden animate-gradient-bg"
       id="valores"
     >
       {/* Background Effect */}
@@ -50,15 +50,15 @@ export function Valores() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 w-full relative z-10">
-        <div className="text-center mb-16 max-w-3xl mx-auto">
-          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-4">Cultura</div>
-          <h2 className="text-4xl md:text-5xl font-sans font-bold text-white mb-6 tracking-tight">Valores e Identidad</h2>
-          <p className="text-slate-400 text-lg font-sans font-medium">
+        <div className="text-center mb-10 md:mb-16 max-w-3xl mx-auto">
+          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3 md:mb-4">Cultura</div>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-bold text-white mb-4 md:mb-6 tracking-tight">Valores e Identidad</h2>
+          <p className="text-slate-400 text-base sm:text-lg font-sans font-medium">
             Nuestra cultura se basa en pilares fundamentales que guían cada decisión y proyecto. Estos son los principios que definen nuestro trabajo.
           </p>
         </div>
 
-        <div className="flex overflow-x-auto md:grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 pb-8 md:pb-0 snap-x [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {valores.map((valor, index) => (
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
@@ -66,18 +66,18 @@ export function Valores() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.4, delay: index * 0.05 }}
               key={index}
-              className="min-w-[280px] w-[85vw] md:w-auto md:min-w-0 snap-center h-full"
+              className="h-full"
             >
-              <Card className="bg-white/5 backdrop-blur-md border border-white/10 shadow-none h-full rounded-[2.5rem] hover:bg-white/10 hover:-translate-y-1 transition-all duration-300">
-                <CardHeader className="p-6 md:p-8 pb-4">
-                  <div className="mb-4 md:mb-6">
-                    <div className="w-12 h-12 rounded-full border border-[#0F62AC]/30 bg-[#0F62AC]/10 flex items-center justify-center text-[#0F62AC]">
+              <Card className="bg-white/5 backdrop-blur-md border border-white/10 shadow-none h-full rounded-3xl md:rounded-[2.5rem] hover:bg-white/10 hover:-translate-y-1 transition-all duration-300">
+                <CardHeader className="p-5 sm:p-6 md:p-8 pb-3 md:pb-4">
+                  <div className="mb-3 md:mb-6">
+                    <div className="w-11 h-11 md:w-12 md:h-12 rounded-full border border-[#0F62AC]/30 bg-[#0F62AC]/10 flex items-center justify-center text-[#0F62AC]">
                       <valor.icon className="w-5 h-5" />
                     </div>
                   </div>
-                  <CardTitle className="text-xl md:text-2xl font-sans font-bold text-white">{valor.title}</CardTitle>
+                  <CardTitle className="text-lg sm:text-xl md:text-2xl font-sans font-bold text-white">{valor.title}</CardTitle>
                 </CardHeader>
-                <CardContent className="p-6 md:p-8 pt-0 flex-grow">
+                <CardContent className="p-5 sm:p-6 md:p-8 pt-0 flex-grow">
                   <p className="text-slate-300 text-sm md:text-base font-sans font-medium leading-relaxed">
                     {valor.description}
                   </p>

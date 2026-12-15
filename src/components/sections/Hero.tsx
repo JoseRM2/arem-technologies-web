@@ -8,7 +8,7 @@ import { getWhatsAppUrl } from "@/lib/contact";
 
 export function Hero() {
   return (
-    <section className="relative w-full min-h-screen flex items-center justify-center overflow-hidden pt-28 pb-16 animate-gradient-bg">
+    <section className="relative w-full min-h-[100svh] flex items-center justify-center overflow-hidden pt-24 pb-12 sm:pt-28 sm:pb-16 animate-gradient-bg">
       {/* Dynamic Background Effects */}
       <div className="absolute inset-0 z-0">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
@@ -20,31 +20,31 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col items-center space-y-8"
+          className="flex flex-col items-center space-y-5 sm:space-y-8"
         >
           {/* Authority Badge */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 border border-white/15 text-slate-200 text-xs sm:text-sm font-semibold backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-[#3898EC] animate-pulse"></span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/10 border border-white/15 text-slate-200 text-[11px] sm:text-sm font-semibold backdrop-blur-md">
+            <span className="w-2 h-2 rounded-full bg-[#3898EC] animate-pulse shrink-0"></span>
             Guadalajara · México · Software Corporativo e IA
           </div>
 
-          <h1 className="text-4xl md:text-6xl lg:text-[4rem] font-sans font-bold text-white tracking-tight leading-[1.1] max-w-5xl">
+          <h1 className="text-[1.85rem] sm:text-4xl md:text-6xl lg:text-[4rem] font-sans font-bold text-white tracking-tight leading-[1.15] sm:leading-[1.1] max-w-5xl">
             Elimina el trabajo manual y escala tu operación con{" "}
             <span className="text-[#3898EC]">Software e IA a Medida</span>
           </h1>
 
-          <p className="text-base md:text-xl text-slate-300 max-w-3xl font-sans font-medium leading-relaxed">
+          <p className="text-sm sm:text-base md:text-xl text-slate-300 max-w-3xl font-sans font-medium leading-relaxed">
             Diseñamos software corporativo, automatizaciones inteligentes y herramientas de escritorio como{" "}
             <strong className="text-white">AREM PDF Studio</strong> para reducir retrabajos, ahorrar horas y darte control operativo en tiempo real.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 pt-2 w-full sm:w-auto justify-center">
-            <Link href="/auditoria">
+          <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1 sm:pt-2 w-full sm:w-auto justify-center">
+            <Link href="/auditoria" className="w-full sm:w-auto">
               <Button
                 size="lg"
-                className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white px-8 h-14 text-base font-semibold rounded-full transition-all shadow-lg shadow-[#0F62AC]/25 border-none cursor-pointer"
+                className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white px-5 sm:px-8 h-12 sm:h-14 text-sm sm:text-base font-semibold rounded-full transition-all shadow-lg shadow-[#0F62AC]/25 border-none cursor-pointer"
               >
-                Solicitar Auditoría Gratuita <ArrowRight className="ml-2 h-5 w-5" />
+                Solicitar Auditoría Gratuita <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 shrink-0" />
               </Button>
             </Link>
             <a
@@ -53,33 +53,34 @@ export function Hero() {
               )}
               target="_blank"
               rel="noopener noreferrer"
+              className="w-full sm:w-auto"
             >
               <Button
                 size="lg"
                 variant="outline"
-                className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white h-14 px-8 text-base font-semibold rounded-full transition-all cursor-pointer"
+                className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white h-12 sm:h-14 px-5 sm:px-8 text-sm sm:text-base font-semibold rounded-full transition-all cursor-pointer"
               >
-                <MessageCircle className="mr-2 h-5 w-5 text-[#25D366]" />
+                <MessageCircle className="mr-2 h-4 w-4 sm:h-5 sm:w-5 text-[#25D366] shrink-0" />
                 Hablar por WhatsApp
               </Button>
             </a>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-400 font-medium">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs sm:text-sm text-slate-400 font-medium">
             <span className="inline-flex items-center gap-1.5">
-              <ShieldCheck className="w-4 h-4 text-[#3898EC]" />
+              <ShieldCheck className="w-4 h-4 text-[#3898EC] shrink-0" />
               Diagnóstico inicial sin costo
             </span>
-            <span>·</span>
+            <span className="hidden sm:inline">·</span>
             <span>Atención directa por WhatsApp</span>
-            <span>·</span>
+            <span className="hidden sm:inline">·</span>
             <span>Remoto y presencial</span>
           </div>
 
           {/* Highlight Pill for AREM PDF Studio */}
           <Link
             href="/productos/pdf-studio"
-            className="group inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 hover:border-[#0F62AC]/60 text-left transition-all duration-300 max-w-2xl"
+            className="group inline-flex items-center gap-3 px-4 py-3 sm:px-5 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/15 hover:border-[#0F62AC]/60 text-left transition-all duration-300 w-full sm:w-auto max-w-2xl"
           >
             <div className="w-9 h-9 rounded-xl bg-[#0F62AC]/20 text-[#3898EC] flex items-center justify-center shrink-0">
               <Sparkles className="w-4 h-4" />

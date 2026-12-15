@@ -33,7 +33,7 @@ export default function AuditoriaPage() {
   return (
     <main className="min-h-screen flex flex-col w-full bg-[#131428] selection:bg-[#0F62AC] selection:text-white">
       <Navbar hideLinks />
-      <section className="relative w-full flex-grow flex items-center justify-center pt-32 pb-20 px-4 min-h-screen">
+      <section className="relative w-full flex-grow flex items-center justify-center pt-24 sm:pt-32 pb-16 px-4">
         <div className="absolute inset-0 z-0">
           <div className="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:32px_32px]"></div>
           <div className="absolute left-0 right-0 top-0 -z-10 m-auto h-[500px] w-[500px] rounded-full bg-[#0F62AC] opacity-20 blur-[150px]"></div>
@@ -42,17 +42,17 @@ export default function AuditoriaPage() {
         <div className="max-w-3xl mx-auto w-full relative z-10">
           <Link
             href="/"
-            className="inline-flex items-center text-white font-bold hover:bg-white/15 mb-8 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md transition-colors"
+            className="inline-flex items-center text-white text-sm font-bold hover:bg-white/15 mb-6 sm:mb-8 bg-white/10 px-4 py-2 rounded-full backdrop-blur-md transition-colors"
           >
             <ArrowLeft className="w-4 h-4 mr-2" />
             Volver al Inicio
           </Link>
 
-          <div className="w-full bg-white/5 backdrop-blur-md border border-white/10 rounded-[2.5rem] p-8 md:p-12 text-center">
-            <h1 className="text-3xl md:text-5xl font-sans font-bold text-white mb-5 tracking-tight">
+          <div className="w-full bg-white/5 backdrop-blur-md border border-white/10 rounded-3xl md:rounded-[2.5rem] p-5 sm:p-8 md:p-12 text-center">
+            <h1 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold text-white mb-4 sm:mb-5 tracking-tight">
               Inicia tu <span className="text-[#3898EC]">Auditoría Gratuita</span>
             </h1>
-            <p className="text-slate-300 text-base md:text-lg mb-8">
+            <p className="text-slate-300 text-sm sm:text-base md:text-lg mb-7 sm:mb-8">
               Descubre los cuellos de botella en tu operación actual y encuentra oportunidades inmediatas de ahorro mediante automatización y software a medida.
             </p>
 

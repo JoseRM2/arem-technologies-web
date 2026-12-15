@@ -47,7 +47,7 @@ export function AuditForm() {
                 id="name"
                 required
                 type="text"
-                className="bg-slate-900/50 border border-white/10 text-white focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-14 px-4 outline-none transition-all"
+                className="bg-slate-900/50 border border-white/10 text-white text-base focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-12 sm:h-14 px-4 outline-none transition-all"
                 placeholder="Tu nombre"
               />
             </div>
@@ -60,7 +60,7 @@ export function AuditForm() {
                 id="company"
                 required
                 type="text"
-                className="bg-slate-900/50 border border-white/10 text-white focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-14 px-4 outline-none transition-all"
+                className="bg-slate-900/50 border border-white/10 text-white text-base focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-12 sm:h-14 px-4 outline-none transition-all"
                 placeholder="Nombre de tu empresa"
               />
             </div>
@@ -75,7 +75,7 @@ export function AuditForm() {
                 name="phone"
                 id="phone"
                 type="tel"
-                className="bg-slate-900/50 border border-white/10 text-white focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-14 px-4 outline-none transition-all"
+                className="bg-slate-900/50 border border-white/10 text-white text-base focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-12 sm:h-14 px-4 outline-none transition-all"
                 placeholder="Ej. 56 6755 3250"
               />
             </div>
@@ -88,7 +88,7 @@ export function AuditForm() {
                 id="email"
                 required
                 type="email"
-                className="bg-slate-900/50 border border-white/10 text-white focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-14 px-4 outline-none transition-all"
+                className="bg-slate-900/50 border border-white/10 text-white text-base focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl h-12 sm:h-14 px-4 outline-none transition-all"
                 placeholder="ejemplo@empresa.com"
               />
             </div>
@@ -102,7 +102,7 @@ export function AuditForm() {
               name="challenge"
               id="challenge"
               required
-              className="bg-slate-900/50 border border-white/10 text-white focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl min-h-[120px] p-4 outline-none transition-all resize-none"
+              className="bg-slate-900/50 border border-white/10 text-white text-base focus:ring-1 focus:ring-[#0F62AC] focus:border-[#0F62AC] rounded-xl min-h-[120px] p-4 outline-none transition-all resize-none"
               placeholder="¿Qué procesos te toman más tiempo manual hoy en día?"
             ></textarea>
           </div>
@@ -110,7 +110,7 @@ export function AuditForm() {
             size="lg"
             type="submit"
             disabled={isPending}
-            className="w-full bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-14 rounded-xl mt-2 cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
+            className="w-full bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-bold h-12 sm:h-14 rounded-xl mt-2 text-sm sm:text-base cursor-pointer disabled:opacity-70 disabled:cursor-not-allowed"
           >
             {isPending ? (
               <span className="flex items-center justify-center">

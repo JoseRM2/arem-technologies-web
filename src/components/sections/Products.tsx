@@ -16,7 +16,7 @@ import { getWhatsAppUrl } from "@/lib/contact";
 
 export function Products() {
   return (
-    <section className="py-20 md:py-28 bg-white" id="productos">
+    <section className="py-14 sm:py-20 md:py-28 bg-white" id="productos">
       <div className="max-w-7xl mx-auto px-4 w-full">
         {/* Section Header */}
         <motion.div
@@ -24,43 +24,43 @@ export function Products() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.5 }}
-          className="text-center max-w-3xl mx-auto mb-14"
+          className="text-center max-w-3xl mx-auto mb-10 sm:mb-14"
         >
-          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-4">
+          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3 sm:mb-4">
             Ecosistema AREM
           </div>
-          <h2 className="text-4xl md:text-5xl font-sans font-bold text-[#131428] mb-5 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-sans font-bold text-[#131428] mb-4 sm:mb-5 tracking-tight">
             Productos y Plataformas
           </h2>
-          <p className="text-slate-600 text-lg font-sans font-medium leading-relaxed">
+          <p className="text-slate-600 text-base sm:text-lg font-sans font-medium leading-relaxed">
             Soluciones listas para implementar en tu empresa y arquitecturas propias que adaptamos a tu operación sin saturar tu presupuesto.
           </p>
         </motion.div>
 
-        <div className="space-y-10">
+        <div className="space-y-8 sm:space-y-10">
           {/* Spotlight Product 1: AREM PDF Studio */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.6 }}
-            className="relative overflow-hidden bg-[#131428] rounded-[2rem] md:rounded-[3rem] p-8 md:p-14 shadow-2xl border border-white/10"
+            className="relative overflow-hidden bg-[#131428] rounded-3xl md:rounded-[3rem] p-5 sm:p-8 md:p-14 shadow-2xl border border-white/10"
           >
             <div className="absolute top-0 right-0 -translate-y-1/3 translate-x-1/4 w-80 h-80 bg-[#0F62AC] rounded-full blur-[120px] opacity-25 pointer-events-none"></div>
             <div className="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-72 h-72 bg-[#0F62AC] rounded-full blur-[120px] opacity-15 pointer-events-none"></div>
 
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-              <div className="lg:col-span-6 text-white space-y-6">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-xs font-bold uppercase tracking-wider">
-                  <Lock className="w-3.5 h-3.5 text-[#3898EC]" />
-                  Producto Destacado · 100% Local (Zero-Cloud)
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-center">
+              <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
+                  <Lock className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
+                  <span>Producto Destacado · 100% Local (Zero-Cloud)</span>
                 </div>
 
-                <h3 className="text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
+                <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
                   AREM PDF Studio
                 </h3>
 
-                <p className="text-slate-300 text-base md:text-lg font-medium leading-relaxed">
+                <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
                   Suite profesional de escritorio para visualizar, editar texto directamente sobre la página, censurar con seguridad forense, aplicar OCR offline y convertir documentos con Office{" "}
                   <strong className="text-white">
                     sin subir tus archivos confidenciales a la nube
@@ -68,7 +68,7 @@ export function Products() {
                   .
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-blue-50 font-medium">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm text-blue-50 font-medium">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
                     Edición WYSIWYG y fuentes reales
@@ -88,25 +88,25 @@ export function Products() {
                 </div>
 
                 {/* Value Chips */}
-                <div className="flex flex-wrap gap-2.5 pt-1">
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
                     Desde $150 + IVA / mes
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
                     Ahorra +75% frente a suites en la nube
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
                     Licencia perpetua disponible
                   </span>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4 pt-2">
-                  <Link href="/productos/pdf-studio">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1 sm:pt-2">
+                  <Link href="/productos/pdf-studio" className="w-full sm:w-auto">
                     <Button
                       size="lg"
-                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-13 px-7 rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
+                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
                     >
-                      Ver funciones y planes <ArrowRight className="ml-2 w-4 h-4" />
+                      Ver funciones y planes <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
                     </Button>
                   </Link>
                   <a
@@ -115,21 +115,22 @@ export function Products() {
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="w-full sm:w-auto"
                   >
                     <Button
                       size="lg"
                       variant="outline"
-                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-13 px-7 rounded-full cursor-pointer"
+                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full cursor-pointer"
                     >
-                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366]" />
+                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366] shrink-0" />
                       Cotizar por WhatsApp
                     </Button>
                   </a>
                 </div>
               </div>
 
-              {/* Product Visual Preview */}
-              <div className="lg:col-span-6 relative">
+              {/* Product Visual Preview (First on mobile for quick recognition) */}
+              <div className="lg:col-span-6 order-first lg:order-last relative">
                 <div className="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl shadow-black/60 bg-white">
                   <Image
                     src="/pdf-studio-editor.jpg"
@@ -158,14 +159,14 @@ export function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.6 }}
-            className="relative overflow-hidden bg-[#131428] rounded-[2rem] md:rounded-[3rem] p-8 md:p-14 shadow-2xl border border-white/10"
+            className="relative overflow-hidden bg-[#131428] rounded-3xl md:rounded-[3rem] p-5 sm:p-8 md:p-14 shadow-2xl border border-white/10"
           >
             <div className="absolute top-0 left-0 -translate-y-1/3 -translate-x-1/4 w-80 h-80 bg-[#0F62AC] rounded-full blur-[120px] opacity-25 pointer-events-none"></div>
             <div className="absolute bottom-0 right-0 translate-y-1/3 translate-x-1/4 w-72 h-72 bg-[#0F62AC] rounded-full blur-[120px] opacity-15 pointer-events-none"></div>
 
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-center">
               {/* Product Visual Preview */}
-              <div className="lg:col-span-6 lg:order-first order-last relative">
+              <div className="lg:col-span-6 order-first relative">
                 <div className="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl shadow-black/60 bg-white">
                   <Image
                     src="/personal-dashboard.jpg"
@@ -186,22 +187,22 @@ export function Products() {
                 </div>
               </div>
 
-              <div className="lg:col-span-6 text-white space-y-6">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-xs font-bold uppercase tracking-wider">
-                  <Users className="w-3.5 h-3.5 text-[#3898EC]" />
-                  SaaS Corporativo & A Medida · LFT México
+              <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
+                  <Users className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
+                  <span>SaaS Corporativo & A Medida · LFT México</span>
                 </div>
 
-                <h3 className="text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
+                <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
                   Plataforma de Manejo de Personal
                 </h3>
 
-                <p className="text-slate-300 text-base md:text-lg font-medium leading-relaxed">
+                <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
                   Controla asistencia validada por{" "}
                   <strong className="text-white">geocercas GPS</strong>, vacaciones y permisos conforme a la LFT, descansos, muro corporativo, expedientes privados y automatizaciones en un solo ecosistema seguro, con adaptaciones a tus reglas de negocio.
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-blue-50 font-medium">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm text-blue-50 font-medium">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
                     Asistencia GPS por geocercas y descansos
@@ -221,25 +222,25 @@ export function Products() {
                 </div>
 
                 {/* Value Chips */}
-                <div className="flex flex-wrap gap-2.5 pt-1">
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
                     SaaS: $25,000 + IVA / mes (incluye ajustes menores)
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
                     Opción A Medida + Propiedad del Código
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
                     Cumplimiento LFT México
                   </span>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4 pt-2">
-                  <Link href="/productos/manejo-de-personal">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1 sm:pt-2">
+                  <Link href="/productos/manejo-de-personal" className="w-full sm:w-auto">
                     <Button
                       size="lg"
-                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-13 px-7 rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
+                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
                     >
-                      Ver módulos y planes <ArrowRight className="ml-2 w-4 h-4" />
+                      Ver módulos y planes <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
                     </Button>
                   </Link>
                   <a
@@ -248,13 +249,14 @@ export function Products() {
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="w-full sm:w-auto"
                   >
                     <Button
                       size="lg"
                       variant="outline"
-                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-13 px-7 rounded-full cursor-pointer"
+                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full cursor-pointer"
                     >
-                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366]" />
+                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366] shrink-0" />
                       Cotizar por WhatsApp
                     </Button>
                   </a>
@@ -269,23 +271,23 @@ export function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.6 }}
-            className="relative overflow-hidden bg-[#131428] rounded-[2rem] md:rounded-[3rem] p-8 md:p-14 shadow-2xl border border-white/10"
+            className="relative overflow-hidden bg-[#131428] rounded-3xl md:rounded-[3rem] p-5 sm:p-8 md:p-14 shadow-2xl border border-white/10"
           >
             <div className="absolute top-0 right-0 -translate-y-1/3 translate-x-1/4 w-80 h-80 bg-[#0F62AC] rounded-full blur-[120px] opacity-25 pointer-events-none"></div>
             <div className="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-72 h-72 bg-[#0F62AC] rounded-full blur-[120px] opacity-15 pointer-events-none"></div>
 
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-              <div className="lg:col-span-6 text-white space-y-6">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-xs font-bold uppercase tracking-wider">
-                  <BarChart3 className="w-3.5 h-3.5 text-[#3898EC]" />
-                  Evaluación de Procesos & 360° · Dashboards + PDF
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-center">
+              <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
+                <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
+                  <BarChart3 className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
+                  <span>Evaluación de Procesos & 360° · Dashboards + PDF</span>
                 </div>
 
-                <h3 className="text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
+                <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
                   Encuestas a Medida
                 </h3>
 
-                <p className="text-slate-300 text-base md:text-lg font-medium leading-relaxed">
+                <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
                   Diagnóstico de procesos internos y evaluación 360° construidos con{" "}
                   <strong className="text-white">
                     tu batería de preguntas, métricas y formulación específica
@@ -293,7 +295,7 @@ export function Products() {
                   . Incluye Dashboard Directivo en tiempo real, contraste de percepción entre áreas y reportes ejecutivos en PDF.
                 </p>
 
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-blue-50 font-medium">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm text-blue-50 font-medium">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
                     Evaluación de procesos, clima y 360°
@@ -313,25 +315,25 @@ export function Products() {
                 </div>
 
                 {/* Value Chips */}
-                <div className="flex flex-wrap gap-2.5 pt-1">
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
+                <div className="flex flex-wrap gap-2 pt-1">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
                     Desde $35,000 + IVA
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
                     Uso de hasta 3 meses
                   </span>
-                  <span className="px-3.5 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
+                  <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
                     Dashboards + Reportes PDF
                   </span>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-4 pt-2">
-                  <Link href="/productos/encuestas-a-medida">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 pt-1 sm:pt-2">
+                  <Link href="/productos/encuestas-a-medida" className="w-full sm:w-auto">
                     <Button
                       size="lg"
-                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-13 px-7 rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
+                      className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
                     >
-                      Ver alcances y cotizar <ArrowRight className="ml-2 w-4 h-4" />
+                      Ver alcances y cotizar <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
                     </Button>
                   </Link>
                   <a
@@ -340,13 +342,14 @@ export function Products() {
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
+                    className="w-full sm:w-auto"
                   >
                     <Button
                       size="lg"
                       variant="outline"
-                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-13 px-7 rounded-full cursor-pointer"
+                      className="w-full sm:w-auto border-white/20 bg-white/5 text-white hover:bg-white/15 hover:text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full cursor-pointer"
                     >
-                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366]" />
+                      <MessageCircle className="mr-2 w-4 h-4 text-[#25D366] shrink-0" />
                       Cotizar por WhatsApp
                     </Button>
                   </a>
@@ -354,7 +357,7 @@ export function Products() {
               </div>
 
               {/* Product Visual Preview */}
-              <div className="lg:col-span-6 relative">
+              <div className="lg:col-span-6 order-first lg:order-last relative">
                 <div className="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl shadow-black/60 bg-white">
                   <Image
                     src="/encuestas-dashboard.jpg"

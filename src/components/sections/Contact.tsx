@@ -14,13 +14,13 @@ export function Contact() {
 
   return (
     <section
-      className="min-h-screen flex items-center justify-center py-12 md:py-20 bg-slate-50"
+      className="flex items-center justify-center py-14 md:py-20 bg-slate-50"
       id="contacto"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 w-full">
         <div className="bg-white rounded-3xl md:rounded-[3rem] shadow-[0_20px_60px_rgb(0,0,0,0.05)] overflow-hidden flex flex-col lg:flex-row border border-slate-100">
           {/* Left Side - Dark Info */}
-          <div className="w-full lg:w-5/12 bg-[#131428] p-8 md:p-16 flex flex-col justify-between relative overflow-hidden">
+          <div className="w-full lg:w-5/12 bg-[#131428] p-6 sm:p-8 md:p-16 flex flex-col justify-between relative overflow-hidden">
             <div className="absolute top-0 right-0 -translate-y-1/3 translate-x-1/3 w-48 md:w-64 h-48 md:h-64 bg-[#0F62AC] rounded-full blur-[60px] md:blur-[80px] opacity-20"></div>
             <div className="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/3 w-48 md:w-64 h-48 md:h-64 bg-[#0F62AC] rounded-full blur-[60px] md:blur-[80px] opacity-20"></div>
 
@@ -89,10 +89,10 @@ export function Contact() {
           </div>
 
           {/* Right Side - Form */}
-          <div className="w-full lg:w-7/12 p-8 md:p-16 bg-white">
+          <div className="w-full lg:w-7/12 p-6 sm:p-8 md:p-16 bg-white">
             <div className="max-w-md mx-auto lg:ml-0">
-              <div className="mb-8 md:mb-10">
-                <div className="w-14 h-14 md:w-20 md:h-20 bg-[#0F62AC]/10 rounded-full flex items-center justify-center text-[#0F62AC] mb-4">
+              <div className="mb-6 sm:mb-8 md:mb-10">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 md:w-20 md:h-20 bg-[#0F62AC]/10 rounded-full flex items-center justify-center text-[#0F62AC] mb-4">
                   <MessageCircle className="w-6 h-6 md:w-8 md:h-8" />
                 </div>
                 <h4 className="text-2xl md:text-3xl font-sans font-bold text-[#131428] mb-2 tracking-tight">
@@ -134,7 +134,7 @@ export function Contact() {
                         name="name"
                         id="name"
                         required
-                        className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-sm md:text-base"
+                        className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-base"
                         placeholder="Tu nombre"
                       />
                     </div>
@@ -146,7 +146,7 @@ export function Contact() {
                         name="phone"
                         id="phone"
                         type="tel"
-                        className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-sm md:text-base"
+                        className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-base"
                         placeholder="Ej. 56 6755 3250"
                       />
                     </div>
@@ -161,7 +161,7 @@ export function Contact() {
                       id="email"
                       type="email"
                       required
-                      className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-sm md:text-base"
+                      className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl h-12 md:h-14 px-4 transition-all text-base"
                       placeholder="ejemplo@empresa.com"
                     />
                   </div>
@@ -174,7 +174,7 @@ export function Contact() {
                       name="message"
                       id="message"
                       required
-                      className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl min-h-[120px] md:min-h-[140px] resize-none transition-all p-4 md:p-5 text-sm md:text-base"
+                      className="bg-slate-50/50 border-slate-200 text-[#131428] focus-visible:ring-1 focus-visible:ring-[#0F62AC] focus-visible:border-[#0F62AC] rounded-lg md:rounded-xl min-h-[120px] md:min-h-[140px] resize-none transition-all p-4 md:p-5 text-base"
                       placeholder="Cuéntanos sobre tu proyecto, licencias de AREM PDF Studio o necesidades operativas..."
                     />
                   </div>

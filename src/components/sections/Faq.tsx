@@ -42,13 +42,13 @@ export function Faq() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-20 md:py-24 bg-white" id="faq">
+    <section className="py-14 sm:py-20 md:py-24 bg-white" id="faq">
       <div className="max-w-4xl mx-auto px-4 w-full">
-        <div className="text-center mb-12">
-          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-4">
+        <div className="text-center mb-10 sm:mb-12">
+          <div className="text-[12px] tracking-[0.2em] uppercase text-[#0F62AC] font-bold mb-3 sm:mb-4">
             Resuelve tus dudas
           </div>
-          <h2 className="text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-4 tracking-tight">
+          <h2 className="text-3xl md:text-5xl font-sans font-bold text-[#131428] mb-3 sm:mb-4 tracking-tight">
             Preguntas Frecuentes
           </h2>
           <p className="text-slate-600 text-base md:text-lg font-medium max-w-2xl mx-auto">
@@ -56,7 +56,7 @@ export function Faq() {
           </p>
         </div>
 
-        <div className="space-y-4">
+        <div className="space-y-3 sm:space-y-4">
           {faqs.map((item, idx) => {
             const isOpen = openIndex === idx;
             return (
@@ -72,9 +72,9 @@ export function Faq() {
                   type="button"
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
                   aria-expanded={isOpen}
-                  className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
+                  className="w-full px-4 sm:px-6 py-4 sm:py-5 text-left flex items-center justify-between gap-4 cursor-pointer"
                 >
-                  <span className="font-bold text-[#131428] text-base md:text-lg">
+                  <span className="font-bold text-[#131428] text-sm sm:text-base md:text-lg">
                     {item.question}
                   </span>
                   <ChevronDown
@@ -84,7 +84,7 @@ export function Faq() {
                   />
                 </button>
                 {isOpen && (
-                  <div className="px-6 pb-5 text-slate-600 text-sm md:text-base font-medium leading-relaxed">
+                  <div className="px-4 sm:px-6 pb-4 sm:pb-5 text-slate-600 text-sm md:text-base font-medium leading-relaxed">
                     {item.answer}
                   </div>
                 )}
@@ -93,19 +93,20 @@ export function Faq() {
           })}
         </div>
 
-        <div className="mt-10 text-center">
+        <div className="mt-8 sm:mt-10 text-center">
           <a
             href={getWhatsAppUrl(
               "Hola, tengo una duda sobre los servicios o licencias de AREM Technologies."
             )}
             target="_blank"
             rel="noopener noreferrer"
+            className="inline-block w-full sm:w-auto"
           >
             <Button
               size="lg"
-              className="bg-[#131428] hover:bg-[#1e2040] text-white font-semibold rounded-full px-8 h-13 cursor-pointer"
+              className="w-full sm:w-auto bg-[#131428] hover:bg-[#1e2040] text-white font-semibold rounded-full px-5 sm:px-8 h-auto min-h-12 py-3 text-sm sm:text-base cursor-pointer"
             >
-              <MessageCircle className="w-4 h-4 mr-2 text-[#25D366]" />
+              <MessageCircle className="w-4 h-4 mr-2 text-[#25D366] shrink-0" />
               ¿Tienes otra pregunta? Escríbenos por WhatsApp
             </Button>
           </a>
