@@ -284,7 +284,7 @@ export function Products() {
                 </div>
 
                 <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
-                  Metrical Desk
+                  Metrical 
                 </h3>
 
                 <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">

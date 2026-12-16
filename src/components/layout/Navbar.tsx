@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { getWhatsAppUrl } from "@/lib/contact";
@@ -49,22 +50,32 @@ export function Navbar({
       <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between">
         <Link
           href="/"
-          className="flex flex-col items-start justify-center cursor-pointer hover:opacity-80 transition-opacity"
+          className="flex items-center gap-2.5 sm:gap-3 cursor-pointer hover:opacity-85 transition-opacity"
         >
-          <span
-            className={`font-extrabold text-[30px] sm:text-[36px] md:text-[40px] leading-none tracking-tighter ${
-              isSolid ? "text-[#131428]" : "text-white"
-            }`}
-          >
-            AREM
-          </span>
-          <span
-            className={`font-bold text-[8px] leading-[1] tracking-[0.25em] uppercase ${
-              isSolid ? "text-slate-600" : "text-slate-300"
-            } ml-[2px] mt-[1px]`}
-          >
-            Technologies
-          </span>
+          <Image
+            src={isSolid ? "/arem-symbol-color.png" : "/arem-symbol-white.png"}
+            alt="Símbolo AREM Technologies"
+            width={40}
+            height={40}
+            priority
+            className="w-8 h-8 sm:w-9 sm:h-9 md:w-10 md:h-10 object-contain shrink-0"
+          />
+          <div className="flex flex-col items-start justify-center">
+            <span
+              className={`font-extrabold text-[26px] sm:text-[32px] md:text-[36px] leading-none tracking-tighter ${
+                isSolid ? "text-[#131428]" : "text-white"
+              }`}
+            >
+              AREM
+            </span>
+            <span
+              className={`font-bold text-[7.5px] sm:text-[8px] leading-[1] tracking-[0.25em] uppercase ${
+                isSolid ? "text-slate-600" : "text-slate-300"
+              } ml-[2px] mt-[2px]`}
+            >
+              Technologies
+            </span>
+          </div>
         </Link>
 
         <div className="flex items-center gap-4 ml-auto">

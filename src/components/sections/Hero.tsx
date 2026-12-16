@@ -3,6 +3,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, MessageCircle, ShieldCheck, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { getWhatsAppUrl } from "@/lib/contact";
 
@@ -20,12 +21,21 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
-          className="flex flex-col items-center space-y-5 sm:space-y-8"
+          className="flex flex-col items-center space-y-4 sm:space-y-6"
         >
-          {/* Authority Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-white/10 border border-white/15 text-slate-200 text-[11px] sm:text-sm font-semibold backdrop-blur-md">
-            <span className="w-2 h-2 rounded-full bg-[#3898EC] animate-pulse shrink-0"></span>
-            Guadalajara · México · Software Corporativo e IA
+
+
+          {/* White Brand Symbol */}
+          <div className="relative flex items-center justify-center pt-1">
+            <div className="absolute inset-0 rounded-full bg-[#3898EC]/25 blur-2xl scale-125 pointer-events-none"></div>
+            <Image
+              src="/arem-symbol-white.png"
+              alt="Símbolo AREM Technologies"
+              width={96}
+              height={96}
+              priority
+              className="relative w-16 h-16 sm:w-20 sm:h-20 md:w-70 md:h-70 object-contain drop-shadow-[0_0_24px_rgba(56,152,236,0.35)]"
+            />
           </div>
 
           <h1 className="text-[1.85rem] sm:text-4xl md:text-6xl lg:text-[4rem] font-sans font-bold text-white tracking-tight leading-[1.15] sm:leading-[1.1] max-w-5xl">

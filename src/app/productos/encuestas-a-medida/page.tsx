@@ -237,7 +237,7 @@ export default function MetricalDeskPage() {
               </div>
 
               <h1 className="text-3xl sm:text-4xl md:text-6xl font-sans font-bold tracking-tight leading-[1.08]">
-                Metrical Desk
+                Metrical 
               </h1>
 
               <p className="text-slate-300 text-sm sm:text-base md:text-xl font-medium leading-relaxed">

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Phone, MessageCircle } from "lucide-react";
 import { PHONE_DISPLAY, TEL_HREF, getWhatsAppUrl } from "@/lib/contact";
@@ -10,13 +11,22 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-5 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 md:gap-12 mb-10 md:mb-16">
           <div className="col-span-1 md:col-span-2 space-y-4 sm:space-y-6">
-            <Link href="/" className="flex flex-col items-start justify-center w-fit">
-              <span className="font-extrabold text-[38px] md:text-[52px] leading-none tracking-tighter text-white">
-                AREM
-              </span>
-              <span className="font-bold text-[10px] leading-[1] tracking-[0.25em] uppercase text-slate-400 ml-[2px] mt-[2px]">
-                Technologies
-              </span>
+            <Link href="/" className="flex items-center gap-3 sm:gap-3.5 w-fit hover:opacity-90 transition-opacity">
+              <Image
+                src="/arem-symbol-white.png"
+                alt="Símbolo AREM Technologies"
+                width={52}
+                height={52}
+                className="w-10 h-10 md:w-12 md:h-12 object-contain shrink-0"
+              />
+              <div className="flex flex-col items-start justify-center">
+                <span className="font-extrabold text-[34px] md:text-[46px] leading-none tracking-tighter text-white">
+                  AREM
+                </span>
+                <span className="font-bold text-[9px] md:text-[10px] leading-[1] tracking-[0.25em] uppercase text-slate-400 ml-[2px] mt-[2px]">
+                  Technologies
+                </span>
+              </div>
             </Link>
             <p className="text-slate-400 text-sm font-medium max-w-sm leading-relaxed mt-4">
               Creamos soluciones de software a medida, automatización e inteligencia artificial que impulsan el futuro operativo de tu empresa, junto con herramientas locales como AREM PDF Studio.
