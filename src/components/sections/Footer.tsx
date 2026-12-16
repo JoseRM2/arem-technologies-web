@@ -39,7 +39,7 @@ export function Footer() {
                 href="/productos/manejo-de-personal"
                 className="hover:text-[#5bb0ff] text-slate-300 transition-colors"
               >
-                Manejo de Personal
+                WorkDesk (Personal)
               </Link>
               <Link
                 href="/productos/encuestas-a-medida"

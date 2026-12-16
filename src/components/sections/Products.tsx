@@ -153,7 +153,7 @@ export function Products() {
             </div>
           </motion.div>
 
-          {/* Spotlight Product 2: Plataforma de Manejo de Personal */}
+          {/* Spotlight Product 2: WorkDesk (Plataforma de Manejo de Personal) */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -169,19 +169,19 @@ export function Products() {
               <div className="lg:col-span-6 order-first relative">
                 <div className="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl shadow-black/60 bg-white">
                   <Image
-                    src="/personal-dashboard.jpg"
-                    alt="Panel principal de la Plataforma de Manejo de Personal"
+                    src="/workdesk-dashboard.jpg"
+                    alt="Panel principal de WorkDesk — Plataforma de Manejo de Personal"
                     width={1024}
-                    height={675}
+                    height={599}
                     className="w-full h-auto object-cover"
                   />
                 </div>
                 <div className="hidden sm:block absolute -bottom-5 -right-5 w-52 md:w-60 rounded-xl overflow-hidden border border-white/25 shadow-2xl bg-white">
                   <Image
-                    src="/personal-asistencia.jpg"
-                    alt="Control de asistencia con geocercas GPS"
+                    src="/workdesk-asistencia.jpg"
+                    alt="Control de asistencia con geocercas GPS en WorkDesk"
                     width={1024}
-                    height={673}
+                    height={598}
                     className="w-full h-auto object-cover"
                   />
                 </div>
@@ -190,11 +190,11 @@ export function Products() {
               <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
                   <Users className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
-                  <span>SaaS Corporativo & A Medida · LFT México</span>
+                  <span>WorkDesk · Plataforma de Manejo de Personal · LFT México</span>
                 </div>
 
                 <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
-                  Plataforma de Manejo de Personal
+                  WorkDesk
                 </h3>
 
                 <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
@@ -217,20 +217,20 @@ export function Products() {
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Muro, expedientes y reglas adaptables
+                    Hasta 300 usuarios base (+ adicionales)
                   </div>
                 </div>
 
                 {/* Value Chips */}
                 <div className="flex flex-wrap gap-2 pt-1">
                   <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-white">
-                    SaaS: $25,000 + IVA / mes (incluye ajustes menores)
+                    SaaS: $25,000 + IVA / mes · Hasta 300 usuarios
                   </span>
                   <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
                     Opción A Medida + Propiedad del Código
                   </span>
                   <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
-                    Cumplimiento LFT México
+                    Adicionales flexibles + ajustes menores
                   </span>
                 </div>
 
@@ -245,7 +245,7 @@ export function Products() {
                   </Link>
                   <a
                     href={getWhatsAppUrl(
-                      "Hola, me interesa conocer más y cotizar la Plataforma de Manejo de Personal de AREM Technologies."
+                      "Hola, me interesa conocer más y cotizar WorkDesk (Plataforma de Manejo de Personal) de AREM Technologies."
                     )}
                     target="_blank"
                     rel="noopener noreferrer"

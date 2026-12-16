@@ -160,7 +160,7 @@ export function Navbar({
                 onClick={() => setMobileOpen(false)}
                 className="py-2 px-3 rounded-xl text-sm font-semibold text-[#5bb0ff] hover:bg-white/10 transition-colors"
               >
-                Manejo de Personal (SaaS y Medida)
+                WorkDesk — Manejo de Personal (SaaS y Medida)
               </Link>
               <Link
                 href="/productos/encuestas-a-medida"

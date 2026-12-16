@@ -499,7 +499,7 @@ export default function EncuestasMedidaPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-[#0F62AC] shrink-0 mt-0.5" />
-                    Opción de extensión continua o integración con tu Plataforma de Manejo de Personal
+                    Opción de extensión continua o integración con WorkDesk (Plataforma de Manejo de Personal)
                   </li>
                 </ul>
               </div>
