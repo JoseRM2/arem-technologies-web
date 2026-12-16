@@ -265,7 +265,7 @@ export function Products() {
             </div>
           </motion.div>
 
-          {/* Spotlight Product 3: Encuestas a Medida */}
+          {/* Spotlight Product 3: Metrical Desk */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -280,37 +280,37 @@ export function Products() {
               <div className="lg:col-span-6 text-white space-y-4 sm:space-y-6">
                 <div className="inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 rounded-2xl sm:rounded-full bg-[#0F62AC]/20 border border-[#0F62AC]/40 text-blue-200 text-[11px] sm:text-xs font-bold uppercase tracking-wider leading-snug">
                   <BarChart3 className="w-3.5 h-3.5 text-[#3898EC] shrink-0" />
-                  <span>Evaluación de Procesos & 360° · Dashboards + PDF</span>
+                  <span>Metrical Desk · Diagnóstico Organizacional · 360° · NOM-035</span>
                 </div>
 
                 <h3 className="text-2xl sm:text-3xl md:text-5xl font-sans font-bold tracking-tight leading-tight">
-                  Encuestas a Medida
+                  Metrical Desk
                 </h3>
 
                 <p className="text-slate-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
-                  Diagnóstico de procesos internos y evaluación 360° construidos con{" "}
+                  Portal exclusivo de diagnóstico organizacional para detectar cuellos de botella y{" "}
                   <strong className="text-white">
-                    tu batería de preguntas, métricas y formulación específica
+                    cuantificar retrabajos en MXN/año
                   </strong>
-                  . Incluye Dashboard Directivo en tiempo real, contraste de percepción entre áreas y reportes ejecutivos en PDF.
+                  , ejecutar evaluaciones 360° con radar y cumplir la NOM-035-STPS-2018 con Copiloto IA, Modo Kiosko y reportes ejecutivos.
                 </p>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 text-sm text-blue-50 font-medium">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Evaluación de procesos, clima y 360°
+                    Procesos y costo de retrabajos en MXN/año
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Carga de tu batería y fórmulas propias
+                    Evaluación 360° con radar y brechas
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Dashboard Directivo (eNPS, Health Index)
+                    Cumplimiento NOM-035-STPS (Guías I–III)
                   </div>
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-4 h-4 text-[#3898EC] shrink-0" />
-                    Reportes PDF · Uso de hasta 3 meses
+                    Copiloto IA, Modo Kiosko y Portal Ejecutivo
                   </div>
                 </div>
 
@@ -320,10 +320,10 @@ export function Products() {
                     Desde $35,000 + IVA
                   </span>
                   <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-emerald-300">
-                    Uso de hasta 3 meses
+                    NOM-035 + 360° + Retrabajos
                   </span>
                   <span className="px-3 py-1.5 rounded-full bg-white/10 border border-white/10 text-xs font-bold text-blue-200">
-                    Dashboards + Reportes PDF
+                    6 entregables (PDF, Excel, Web)
                   </span>
                 </div>
 
@@ -333,12 +333,12 @@ export function Products() {
                       size="lg"
                       className="w-full sm:w-auto bg-[#0F62AC] hover:bg-[#0A4B85] text-white font-semibold h-12 sm:h-13 px-5 sm:px-7 text-sm sm:text-base rounded-full shadow-lg shadow-[#0F62AC]/25 cursor-pointer"
                     >
-                      Ver alcances y cotizar <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
+                      Ver módulos y planes <ArrowRight className="ml-2 w-4 h-4 shrink-0" />
                     </Button>
                   </Link>
                   <a
                     href={getWhatsAppUrl(
-                      "Hola, me interesa cotizar la plataforma de Encuestas a Medida (evaluación de procesos / 360°) de AREM Technologies."
+                      "Hola, me interesa conocer más y cotizar Metrical Desk (procesos, retrabajos, 360° y NOM-035) de AREM Technologies."
                     )}
                     target="_blank"
                     rel="noopener noreferrer"
@@ -360,19 +360,19 @@ export function Products() {
               <div className="lg:col-span-6 order-first lg:order-last relative">
                 <div className="relative rounded-2xl overflow-hidden border border-white/20 shadow-2xl shadow-black/60 bg-white">
                   <Image
-                    src="/encuestas-dashboard.jpg"
-                    alt="Dashboard Directivo de Encuestas a Medida"
+                    src="/metrical-panel.jpg"
+                    alt="Panel General de Metrical Desk — Diagnóstico Organizacional"
                     width={1024}
-                    height={678}
+                    height={640}
                     className="w-full h-auto object-cover"
                   />
                 </div>
                 <div className="hidden sm:block absolute -bottom-5 -left-5 w-48 md:w-56 rounded-xl overflow-hidden border border-white/25 shadow-2xl bg-white">
                   <Image
-                    src="/encuestas-inicio.jpg"
-                    alt="Inicio de encuesta de evaluación de procesos"
+                    src="/metrical-360.jpg"
+                    alt="Evaluación 360° con radar y brechas en Metrical Desk"
                     width={1024}
-                    height={678}
+                    height={600}
                     className="w-full h-auto object-cover"
                   />
                 </div>

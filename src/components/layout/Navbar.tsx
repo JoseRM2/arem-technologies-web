@@ -167,7 +167,7 @@ export function Navbar({
                 onClick={() => setMobileOpen(false)}
                 className="py-2 px-3 rounded-xl text-sm font-semibold text-[#5bb0ff] hover:bg-white/10 transition-colors"
               >
-                Encuestas a Medida (Procesos y 360°)
+                Metrical Desk — Diagnóstico, 360° y NOM-035
               </Link>
               <div className="pt-3 mt-2 border-t border-white/10 flex flex-col gap-3">
                 <Link

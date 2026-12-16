@@ -45,7 +45,7 @@ export function Footer() {
                 href="/productos/encuestas-a-medida"
                 className="hover:text-[#5bb0ff] text-slate-300 transition-colors"
               >
-                Encuestas a Medida
+                Metrical Desk (Diagnóstico)
               </Link>
               <Link href="/#metodo" className="hover:text-white transition-colors">
                 Método
